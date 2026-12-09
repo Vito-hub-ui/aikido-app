@@ -1,0 +1,1 @@
+import{B as e}from"./index-BvphWGKj.js";var t=e();t.map(e=>({value:e.id,label:`${e.name} · ${e.color}`}));function n(){return t}function r(e,t){if(e)return t.find(t=>t.id===e)}export{n,r as t};
